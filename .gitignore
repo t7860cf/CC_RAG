@@ -1,0 +1,28 @@
+# Repository-local and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.log
+*.bundle
+
+# Root-level temporary archives and backups
+*.zip
+*.tar
+*.tar.gz
+*_backup*/
+
+# Runtime assets must stay outside version control
+rag-fusion-platform/runtime/
+rag-fusion-platform/.venv*/
+rag-fusion-platform/apps/web/node_modules/
+rag-fusion-platform/apps/web/dist/
+upstream/LightRAG/.venv*/
+upstream/RAG-Anything/.venv*/
+
+# Secrets
+rag-fusion-platform/.env
+upstream/LightRAG/.env
+upstream/RAG-Anything/.env
