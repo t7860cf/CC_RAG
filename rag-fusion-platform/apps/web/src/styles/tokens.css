@@ -1,0 +1,12 @@
+:root {
+  color-scheme: light;
+  --color-bg: #f5f7f9;
+  --color-panel: #ffffff;
+  --color-line: #d8dee6;
+  --color-text: #15202b;
+  --color-muted: #5d6b78;
+  --color-accent: #126b5d;
+  --color-accent-dark: #0d4e44;
+  --color-warn: #9a5b00;
+  --radius-panel: 8px;
+}

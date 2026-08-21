@@ -1,0 +1,288 @@
+{
+  "run_id": "retrieval-hardening-verification-20260720-final",
+  "started_at": "2026-07-20T07:06:42.261Z",
+  "base_url": "http://127.0.0.1:8081",
+  "runs_per_case": 1,
+  "cases": [
+    {
+      "case_id": "Q5",
+      "iteration": 1,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 59.7,
+      "answer": "**研究对象**\n\n*   **邓爱萍 2023**：纳入50例50眼累及黄斑中心凹的糖尿病性黄斑水肿（DME）患者，这些患者被定义为对抗血管内皮生长因子（VEGF）治疗反应不佳 [E1]。\n*   **Ozsaygılı 2024**：纳入82例82眼完成12个月随访的DME患者，分为连续治疗（CT）组和每月治疗（MT）组 [E13]。\n*   **Maturi 2018**：研究涉及接受雷珠单抗治疗的DME患者，其中一部分患者在雷珠单抗治疗基础上早期加入地塞米松玻璃体内植入剂（IDI），另一部分继续雷珠单抗联合假手术注射 [E7][E11]。\n\n**治疗方案**\n\n*   **邓爱萍 2023**：将患者分为康柏西普单药治疗组及地塞米松玻璃体内植入剂（IDI）早期联合康柏西普治疗组。联合组在首针康柏西普治疗后2周行IDI注射，随后两组均按既定方案进行康柏西普治疗，观察终点为48周 [E1][E15]。\n*   **Ozsaygılı 2024**：比较了地塞米松植入剂联合阿柏西普（Aflibercept）的不同给药间隔（连续治疗 vs 每月治疗）对DME患者一年预后的影响 [E2][E13]。\n*   **Maturi 2018**：比较了“地塞米松+雷珠单抗”联合治疗与“假手术+雷珠单抗”对照治疗在24周时的疗效 [E7][E11]。\n\n**主要结论**\n\n*   **邓爱萍 2023**：IDI早期联合康柏西普可快速缓解抗VEGF治疗反应不佳DME患眼的黄斑水肿，获得更好的持续性视力改善，其效果优于康柏西普单药治疗。但联合治疗需关注患者眼压增高的可能，尤其在注射后1～2个月为高峰期 [E1]。\n*   **Ozsaygılı 2024**：研究旨在评估地塞米松植入剂联合阿柏西普单药治疗对伴有炎症生物标志物的初治DME患者一年预后的影响，并比较不同注射方案的效果 [E2][E13]。\n*   **Maturi 2018**：在24周时，联合治疗组的视网膜厚度发生了显著降低，但联合治疗组和雷珠单抗组患者的平均最佳矫正视力（BCVA）差异无统计学意义 [E8]。",
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-3544dfade5d0495c84a0ca8954700245",
+          "title": "doc-adb5ca1c181a.pdf",
+          "document_id": "doc-adb5ca1c181a.pdf",
+          "chunk_id": "doc-5e887a249638ab6d7831ab6f139f2d5a-chunk-001",
+          "asset_type": null
+        },
+        {
+          "evidence_id": "E13",
+          "citation_id": "citation-c469c433b48542699841413fea04358f",
+          "title": "doc-c6a640f17b5a.pdf",
+          "document_id": "doc-c6a640f17b5a.pdf",
+          "chunk_id": "doc-5fcc77052189839e646d3f454db9e2f6-chunk-011",
+          "asset_type": null
+        },
+        {
+          "evidence_id": "E7",
+          "citation_id": "citation-68f2c305b9db487986660577c9dc93d1",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-013",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E11",
+          "citation_id": "citation-69bed90369964cdc8fa9d264e1c2a579",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-021",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E15",
+          "citation_id": "citation-c5027a8c5c39450c93ebf6223eca7411",
+          "title": "doc-adb5ca1c181a.pdf",
+          "document_id": "doc-adb5ca1c181a.pdf",
+          "chunk_id": "doc-5e887a249638ab6d7831ab6f139f2d5a-chunk-004",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E2",
+          "citation_id": "citation-6233ee519b1b49ceacf6b093b7dcf9ca",
+          "title": "doc-c6a640f17b5a.pdf",
+          "document_id": "doc-c6a640f17b5a.pdf",
+          "chunk_id": "doc-5fcc77052189839e646d3f454db9e2f6-chunk-000",
+          "asset_type": null
+        },
+        {
+          "evidence_id": "E8",
+          "citation_id": "citation-59a57169ed7d4317965bab70678aaa76",
+          "title": "doc-adb5ca1c181a.pdf",
+          "document_id": "doc-adb5ca1c181a.pdf",
+          "chunk_id": "doc-5e887a249638ab6d7831ab6f139f2d5a-chunk-012",
+          "asset_type": null
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E1",
+          "E13",
+          "E7",
+          "E11",
+          "E15",
+          "E2",
+          "E8"
+        ],
+        "citation_evidence_ids": [
+          "E1",
+          "E13",
+          "E7",
+          "E11",
+          "E15",
+          "E2",
+          "E8"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {
+          "requested": [
+            "doc-adb5ca1c181a.pdf",
+            "doc-c6a640f17b5a.pdf",
+            "doc-44fb644d1457.pdf"
+          ],
+          "matched": [
+            "doc-adb5ca1c181a.pdf",
+            "doc-c6a640f17b5a.pdf",
+            "doc-44fb644d1457.pdf"
+          ],
+          "missing": [],
+          "status": "complete"
+        },
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": [
+          "doc-adb5ca1c181a",
+          "doc-c6a640f17b5a",
+          "doc-44fb644d1457"
+        ]
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-3544dfade5d0495c84a0ca8954700245",
+          "http_status": 200,
+          "document_title": "邓爱萍2023.9 眼科新进展.pdf",
+          "contains_table": false
+        },
+        {
+          "evidence_id": "E13",
+          "citation_id": "citation-c469c433b48542699841413fea04358f",
+          "http_status": 200,
+          "document_title": "Ozsaygılı C.Int Ophthalmol. 2024.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E7",
+          "citation_id": "citation-68f2c305b9db487986660577c9dc93d1",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E11",
+          "citation_id": "citation-69bed90369964cdc8fa9d264e1c2a579",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E15",
+          "citation_id": "citation-c5027a8c5c39450c93ebf6223eca7411",
+          "http_status": 200,
+          "document_title": "邓爱萍2023.9 眼科新进展.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E2",
+          "citation_id": "citation-6233ee519b1b49ceacf6b093b7dcf9ca",
+          "http_status": 200,
+          "document_title": "Ozsaygılı C.Int Ophthalmol. 2024.pdf",
+          "contains_table": false
+        },
+        {
+          "evidence_id": "E8",
+          "citation_id": "citation-59a57169ed7d4317965bab70678aaa76",
+          "http_status": 200,
+          "document_title": "邓爱萍2023.9 眼科新进展.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+        "mode": "mix",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "mix",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [],
+          "ll_keywords": [],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "general",
+          "person": "三篇文档",
+          "time_range": {
+            "start": "2018",
+            "end": "2023"
+          },
+          "temporal_focus": "range",
+          "original_query": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+          "retrieval_query": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+          "suggested_mode": "mix",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [],
+          "low_level_keywords": []
+        },
+        "answer_present": true,
+        "citation_count": 7,
+        "citations_with_snippet": 7,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 20
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 7,
+        "final_evidence_count": 7,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-table-2",
+            "asset-table-4",
+            "asset-table-2"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    }
+  ],
+  "finished_at": "2026-07-20T07:07:41.920Z",
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+  }
+}

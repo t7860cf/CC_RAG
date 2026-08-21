@@ -1,0 +1,16 @@
+.venv/
+.venv_broken_from_python310/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+runtime/
+.pytest_cache/
+handoff/codegraph-indexes/
+.superpowers/
+apps/web/node_modules/
+apps/web/dist/
+apps/web/*.tsbuildinfo
+apps/web/vite.config.js
+apps/web/vite.config.d.ts

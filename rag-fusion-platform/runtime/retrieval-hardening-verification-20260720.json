@@ -1,0 +1,2991 @@
+{
+  "run_id": "retrieval-hardening-verification-20260720-final",
+  "started_at": "2026-07-20T06:48:11.426Z",
+  "base_url": "http://127.0.0.1:8081",
+  "runs_per_case": 5,
+  "cases": [
+    {
+      "case_id": "Q1",
+      "iteration": 1,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 107,
+      "answer": "蔡峰的第一份工作是2012年9月至2015年8月在南京仁齐科技有限责任公司担任研发工程师 [E1]。其主要职责包括参与“好学365”安卓APP核心模块的开发、调试与优化；基于Java技术栈进行Web后台服务开发、接口实现与数据库设计；负责对日软件“图管王”的日常维护、问题排查、版本迭代与功能优化；以及参与需求沟通、开发排期、测试联调，输出开发文档和接口文档，配合项目按期交付 [E1]。",
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-f6d57f26cd484a09b59db0afcc6ce245",
+          "title": "doc-47bd9f561224.pdf",
+          "document_id": "doc-47bd9f561224.pdf",
+          "chunk_id": "doc-dbe58314323a30be26cb12d1b349b120-chunk-008",
+          "asset_type": "image"
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E1"
+        ],
+        "citation_evidence_ids": [
+          "E1"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {},
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": []
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-f6d57f26cd484a09b59db0afcc6ce245",
+          "http_status": 200,
+          "document_title": "蔡峰_AI项目经理_产品项目复合版cs.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "蔡峰的第一份工作是什么？时间和主要职责是什么？\n检索约束：优先使用简历中最早的带时间范围工作经历、公司、职位和主要工作内容回答。",
+        "mode": "vector",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "vector",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [
+            "工作经历",
+            "项目经历"
+          ],
+          "ll_keywords": [
+            "蔡峰的",
+            "第一份",
+            "最早",
+            "起始",
+            "工作内容",
+            "公司"
+          ],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "resume_work",
+          "person": "蔡峰的",
+          "time_range": null,
+          "temporal_focus": "first",
+          "original_query": "蔡峰的第一份工作是什么？时间和主要职责是什么？",
+          "retrieval_query": "蔡峰的第一份工作是什么？时间和主要职责是什么？\n检索约束：优先使用简历中最早的带时间范围工作经历、公司、职位和主要工作内容回答。",
+          "suggested_mode": "vector",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [
+            "工作经历",
+            "项目经历"
+          ],
+          "low_level_keywords": [
+            "蔡峰的",
+            "第一份",
+            "最早",
+            "起始",
+            "工作内容",
+            "公司"
+          ]
+        },
+        "answer_present": true,
+        "citation_count": 1,
+        "citations_with_snippet": 1,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 20
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 1,
+        "final_evidence_count": 1,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-image-4"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q1",
+      "iteration": 2,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 8.2,
+      "answer": "蔡峰的第一份工作是2012年9月至2015年8月在南京仁齐科技有限责任公司担任研发工程师 [E1]。其主要职责包括参与“好学365”安卓APP核心模块的开发、调试与优化；基于Java技术栈进行Web后台服务开发、接口实现与数据库设计；负责对日软件“图管王”的日常维护、问题排查、版本迭代与功能优化；以及参与需求沟通、开发排期、测试联调，输出开发文档和接口文档，配合项目按期交付 [E1]。",
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-43c5f39ed9494a7e8c331c6ddf94057f",
+          "title": "doc-47bd9f561224.pdf",
+          "document_id": "doc-47bd9f561224.pdf",
+          "chunk_id": "doc-dbe58314323a30be26cb12d1b349b120-chunk-008",
+          "asset_type": "image"
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E1"
+        ],
+        "citation_evidence_ids": [
+          "E1"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {},
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": []
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-43c5f39ed9494a7e8c331c6ddf94057f",
+          "http_status": 200,
+          "document_title": "蔡峰_AI项目经理_产品项目复合版cs.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "蔡峰的第一份工作是什么？时间和主要职责是什么？\n检索约束：优先使用简历中最早的带时间范围工作经历、公司、职位和主要工作内容回答。",
+        "mode": "vector",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "vector",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [
+            "工作经历",
+            "项目经历"
+          ],
+          "ll_keywords": [
+            "蔡峰的",
+            "第一份",
+            "最早",
+            "起始",
+            "工作内容",
+            "公司"
+          ],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "resume_work",
+          "person": "蔡峰的",
+          "time_range": null,
+          "temporal_focus": "first",
+          "original_query": "蔡峰的第一份工作是什么？时间和主要职责是什么？",
+          "retrieval_query": "蔡峰的第一份工作是什么？时间和主要职责是什么？\n检索约束：优先使用简历中最早的带时间范围工作经历、公司、职位和主要工作内容回答。",
+          "suggested_mode": "vector",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [
+            "工作经历",
+            "项目经历"
+          ],
+          "low_level_keywords": [
+            "蔡峰的",
+            "第一份",
+            "最早",
+            "起始",
+            "工作内容",
+            "公司"
+          ]
+        },
+        "answer_present": true,
+        "citation_count": 1,
+        "citations_with_snippet": 1,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 20
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 1,
+        "final_evidence_count": 1,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-image-4"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q1",
+      "iteration": 3,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 23.7,
+      "answer": "蔡峰的第一份工作是2012年9月至2015年8月在南京仁齐科技有限责任公司担任研发工程师 [E1]。其主要职责包括参与“好学365”安卓APP核心模块的开发、调试与优化；基于Java技术栈进行Web后台服务开发、接口实现与数据库设计；负责对日软件“图管王”的日常维护、问题排查、版本迭代与功能优化；以及参与需求沟通、开发排期、测试联调，输出开发文档和接口文档，配合项目按期交付 [E1]。",
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-001d0ccb4e6141848f6497cee3986fae",
+          "title": "doc-47bd9f561224.pdf",
+          "document_id": "doc-47bd9f561224.pdf",
+          "chunk_id": "doc-dbe58314323a30be26cb12d1b349b120-chunk-008",
+          "asset_type": "image"
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E1"
+        ],
+        "citation_evidence_ids": [
+          "E1"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {},
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": []
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-001d0ccb4e6141848f6497cee3986fae",
+          "http_status": 200,
+          "document_title": "蔡峰_AI项目经理_产品项目复合版cs.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "蔡峰的第一份工作是什么？时间和主要职责是什么？\n检索约束：优先使用简历中最早的带时间范围工作经历、公司、职位和主要工作内容回答。",
+        "mode": "vector",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "vector",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [
+            "工作经历",
+            "项目经历"
+          ],
+          "ll_keywords": [
+            "蔡峰的",
+            "第一份",
+            "最早",
+            "起始",
+            "工作内容",
+            "公司"
+          ],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "resume_work",
+          "person": "蔡峰的",
+          "time_range": null,
+          "temporal_focus": "first",
+          "original_query": "蔡峰的第一份工作是什么？时间和主要职责是什么？",
+          "retrieval_query": "蔡峰的第一份工作是什么？时间和主要职责是什么？\n检索约束：优先使用简历中最早的带时间范围工作经历、公司、职位和主要工作内容回答。",
+          "suggested_mode": "vector",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [
+            "工作经历",
+            "项目经历"
+          ],
+          "low_level_keywords": [
+            "蔡峰的",
+            "第一份",
+            "最早",
+            "起始",
+            "工作内容",
+            "公司"
+          ]
+        },
+        "answer_present": true,
+        "citation_count": 1,
+        "citations_with_snippet": 1,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 20
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 1,
+        "final_evidence_count": 1,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-image-4"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q1",
+      "iteration": 4,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 17.9,
+      "answer": "蔡峰的第一份工作是2012年9月至2015年8月在南京仁齐科技有限责任公司担任研发工程师 [E1]。其主要职责包括参与“好学365”安卓APP核心模块的开发、调试与优化；基于Java技术栈进行Web后台服务开发、接口实现与数据库设计；负责对日软件“图管王”的日常维护、问题排查、版本迭代与功能优化；以及参与需求沟通、开发排期、测试联调，输出开发文档和接口文档，配合项目按期交付 [E1]。",
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-ddbf7deef20e451a9fe3a39d618779ae",
+          "title": "doc-47bd9f561224.pdf",
+          "document_id": "doc-47bd9f561224.pdf",
+          "chunk_id": "doc-dbe58314323a30be26cb12d1b349b120-chunk-008",
+          "asset_type": "image"
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E1"
+        ],
+        "citation_evidence_ids": [
+          "E1"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {},
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": []
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-ddbf7deef20e451a9fe3a39d618779ae",
+          "http_status": 200,
+          "document_title": "蔡峰_AI项目经理_产品项目复合版cs.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "蔡峰的第一份工作是什么？时间和主要职责是什么？\n检索约束：优先使用简历中最早的带时间范围工作经历、公司、职位和主要工作内容回答。",
+        "mode": "vector",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "vector",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [
+            "工作经历",
+            "项目经历"
+          ],
+          "ll_keywords": [
+            "蔡峰的",
+            "第一份",
+            "最早",
+            "起始",
+            "工作内容",
+            "公司"
+          ],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "resume_work",
+          "person": "蔡峰的",
+          "time_range": null,
+          "temporal_focus": "first",
+          "original_query": "蔡峰的第一份工作是什么？时间和主要职责是什么？",
+          "retrieval_query": "蔡峰的第一份工作是什么？时间和主要职责是什么？\n检索约束：优先使用简历中最早的带时间范围工作经历、公司、职位和主要工作内容回答。",
+          "suggested_mode": "vector",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [
+            "工作经历",
+            "项目经历"
+          ],
+          "low_level_keywords": [
+            "蔡峰的",
+            "第一份",
+            "最早",
+            "起始",
+            "工作内容",
+            "公司"
+          ]
+        },
+        "answer_present": true,
+        "citation_count": 1,
+        "citations_with_snippet": 1,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 20
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 1,
+        "final_evidence_count": 1,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-image-4"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q1",
+      "iteration": 5,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 91.3,
+      "answer": "蔡峰的第一份工作是2012年9月至2015年8月在南京仁齐科技有限责任公司担任研发工程师 [E1]。\n\n主要职责包括：\n*   参与“好学365”安卓APP核心模块开发，负责功能实现、调试与优化 [E1]。\n*   基于Java技术栈进行Web后台服务开发、接口实现与数据库设计 [E1]。\n*   负责对日软件“图管王”日常维护、问题排查、版本迭代与功能优化 [E1]。\n*   参与需求沟通、开发排期、测试联调，输出开发文档、接口文档，配合项目按期交付 [E1]。",
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-80b3e81a16b24ddbb4127d1c102ae28d",
+          "title": "doc-47bd9f561224.pdf",
+          "document_id": "doc-47bd9f561224.pdf",
+          "chunk_id": "doc-dbe58314323a30be26cb12d1b349b120-chunk-008",
+          "asset_type": "image"
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E1"
+        ],
+        "citation_evidence_ids": [
+          "E1"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {},
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": []
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-80b3e81a16b24ddbb4127d1c102ae28d",
+          "http_status": 200,
+          "document_title": "蔡峰_AI项目经理_产品项目复合版cs.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "蔡峰的第一份工作是什么？时间和主要职责是什么？\n检索约束：优先使用简历中最早的带时间范围工作经历、公司、职位和主要工作内容回答。",
+        "mode": "vector",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "vector",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [
+            "工作经历",
+            "项目经历"
+          ],
+          "ll_keywords": [
+            "蔡峰的",
+            "第一份",
+            "最早",
+            "起始",
+            "工作内容",
+            "公司"
+          ],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "resume_work",
+          "person": "蔡峰的",
+          "time_range": null,
+          "temporal_focus": "first",
+          "original_query": "蔡峰的第一份工作是什么？时间和主要职责是什么？",
+          "retrieval_query": "蔡峰的第一份工作是什么？时间和主要职责是什么？\n检索约束：优先使用简历中最早的带时间范围工作经历、公司、职位和主要工作内容回答。",
+          "suggested_mode": "vector",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [
+            "工作经历",
+            "项目经历"
+          ],
+          "low_level_keywords": [
+            "蔡峰的",
+            "第一份",
+            "最早",
+            "起始",
+            "工作内容",
+            "公司"
+          ]
+        },
+        "answer_present": true,
+        "citation_count": 1,
+        "citations_with_snippet": 1,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 20
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 1,
+        "final_evidence_count": 1,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-image-4"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q3",
+      "iteration": 1,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 78.9,
+      "answer": "在 Maturi 论文的 Table 3 中，Change at 24 wk from randomization visit 的 Mean (SD) letters 分别为：Dexamethasone + Ranibizumab 组为 2.7 (9.8)，Sham Treatment + Ranibizumab 组为 3.0 (7.1) [E4]。",
+      "citations": [
+        {
+          "evidence_id": "E4",
+          "citation_id": "citation-5778052af168436b8a9e5c4333a8fb36",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-022",
+          "asset_type": "table"
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E4"
+        ],
+        "citation_evidence_ids": [
+          "E4"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {
+          "requested": [
+            "doc-44fb644d1457.pdf"
+          ],
+          "matched": [
+            "doc-44fb644d1457.pdf"
+          ],
+          "missing": [],
+          "status": "complete"
+        },
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": [
+          "doc-44fb644d1457"
+        ]
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E4",
+          "citation_id": "citation-5778052af168436b8a9e5c4333a8fb36",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？\nRetrieval hint: prioritize the exact structured table rows from the named table, preserve decimal precision, and do not substitute rounded prose values.",
+        "mode": "mix",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "mix",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [],
+          "ll_keywords": [],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "general",
+          "person": null,
+          "time_range": null,
+          "temporal_focus": null,
+          "original_query": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？",
+          "retrieval_query": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？\nRetrieval hint: prioritize the exact structured table rows from the named table, preserve decimal precision, and do not substitute rounded prose values.",
+          "suggested_mode": "mix",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [],
+          "low_level_keywords": []
+        },
+        "answer_present": true,
+        "citation_count": 1,
+        "citations_with_snippet": 1,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 10
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 1,
+        "final_evidence_count": 1,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-table-4"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q3",
+      "iteration": 2,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 44.9,
+      "answer": "在 Maturi 论文的 Table 3 中，Change at 24 wk from randomization visit 的 Mean (SD) letters 分别为：Dexamethasone + Ranibizumab 组为 2.7 (9.8)，Sham Treatment + Ranibizumab 组为 3.0 (7.1) [E4]。",
+      "citations": [
+        {
+          "evidence_id": "E4",
+          "citation_id": "citation-5e887609b0d243daaaecd9d7cbeb9de2",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-022",
+          "asset_type": "table"
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E4"
+        ],
+        "citation_evidence_ids": [
+          "E4"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {
+          "requested": [
+            "doc-44fb644d1457.pdf"
+          ],
+          "matched": [
+            "doc-44fb644d1457.pdf"
+          ],
+          "missing": [],
+          "status": "complete"
+        },
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": [
+          "doc-44fb644d1457"
+        ]
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E4",
+          "citation_id": "citation-5e887609b0d243daaaecd9d7cbeb9de2",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？\nRetrieval hint: prioritize the exact structured table rows from the named table, preserve decimal precision, and do not substitute rounded prose values.",
+        "mode": "mix",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "mix",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [],
+          "ll_keywords": [],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "general",
+          "person": null,
+          "time_range": null,
+          "temporal_focus": null,
+          "original_query": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？",
+          "retrieval_query": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？\nRetrieval hint: prioritize the exact structured table rows from the named table, preserve decimal precision, and do not substitute rounded prose values.",
+          "suggested_mode": "mix",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [],
+          "low_level_keywords": []
+        },
+        "answer_present": true,
+        "citation_count": 1,
+        "citations_with_snippet": 1,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 10
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 1,
+        "final_evidence_count": 1,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-table-4"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q3",
+      "iteration": 3,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 96.2,
+      "answer": "在 Maturi 论文的 Table 3 中，Change at 24 wk from randomization visit 的 Mean (SD) letters 分别为：Dexamethasone + Ranibizumab 组为 2.7 (9.8)，Sham Treatment + Ranibizumab 组为 3.0 (7.1) [E4]。",
+      "citations": [
+        {
+          "evidence_id": "E4",
+          "citation_id": "citation-a419a228c1d94b4a96fd90e550466972",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-022",
+          "asset_type": "table"
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E4"
+        ],
+        "citation_evidence_ids": [
+          "E4"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {
+          "requested": [
+            "doc-44fb644d1457.pdf"
+          ],
+          "matched": [
+            "doc-44fb644d1457.pdf"
+          ],
+          "missing": [],
+          "status": "complete"
+        },
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": [
+          "doc-44fb644d1457"
+        ]
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E4",
+          "citation_id": "citation-a419a228c1d94b4a96fd90e550466972",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？\nRetrieval hint: prioritize the exact structured table rows from the named table, preserve decimal precision, and do not substitute rounded prose values.",
+        "mode": "mix",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "mix",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [],
+          "ll_keywords": [],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "general",
+          "person": null,
+          "time_range": null,
+          "temporal_focus": null,
+          "original_query": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？",
+          "retrieval_query": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？\nRetrieval hint: prioritize the exact structured table rows from the named table, preserve decimal precision, and do not substitute rounded prose values.",
+          "suggested_mode": "mix",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [],
+          "low_level_keywords": []
+        },
+        "answer_present": true,
+        "citation_count": 1,
+        "citations_with_snippet": 1,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 10
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 1,
+        "final_evidence_count": 1,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-table-4"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q3",
+      "iteration": 4,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 163.1,
+      "answer": "在 Maturi 论文的 Table 3（）中，Change at 24 wk from randomization visit 的 Mean (SD) letters 分别为：\n*   Dexamethasone + Ranibizumab 组：2.7 (9.8) [E4]\n*   Sham Treatment + Ranibizumab 组：3.0 (7.1) [E4]",
+      "citations": [
+        {
+          "evidence_id": "E4",
+          "citation_id": "citation-2550472173914e57959ef46a5124f1a7",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-022",
+          "asset_type": "table"
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E4"
+        ],
+        "citation_evidence_ids": [
+          "E4"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {
+          "requested": [
+            "doc-44fb644d1457.pdf"
+          ],
+          "matched": [
+            "doc-44fb644d1457.pdf"
+          ],
+          "missing": [],
+          "status": "complete"
+        },
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": [
+          "doc-44fb644d1457"
+        ]
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E4",
+          "citation_id": "citation-2550472173914e57959ef46a5124f1a7",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？\nRetrieval hint: prioritize the exact structured table rows from the named table, preserve decimal precision, and do not substitute rounded prose values.",
+        "mode": "mix",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "mix",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [],
+          "ll_keywords": [],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "general",
+          "person": null,
+          "time_range": null,
+          "temporal_focus": null,
+          "original_query": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？",
+          "retrieval_query": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？\nRetrieval hint: prioritize the exact structured table rows from the named table, preserve decimal precision, and do not substitute rounded prose values.",
+          "suggested_mode": "mix",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [],
+          "low_level_keywords": []
+        },
+        "answer_present": true,
+        "citation_count": 1,
+        "citations_with_snippet": 1,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 10
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 1,
+        "final_evidence_count": 1,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-table-4"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q3",
+      "iteration": 5,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 107.1,
+      "answer": "在 Maturi 论文的 Table 3（）中，Change at 24 wk from randomization visit 的 Mean (SD) letters 分别为：\n*   Dexamethasone + Ranibizumab 组：2.7 (9.8) [E4]\n*   Sham Treatment + Ranibizumab 组：3.0 (7.1) [E4]",
+      "citations": [
+        {
+          "evidence_id": "E4",
+          "citation_id": "citation-e2e2ad2df4154f3c85d5b9ccecb982c9",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-022",
+          "asset_type": "table"
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E4"
+        ],
+        "citation_evidence_ids": [
+          "E4"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {
+          "requested": [
+            "doc-44fb644d1457.pdf"
+          ],
+          "matched": [
+            "doc-44fb644d1457.pdf"
+          ],
+          "missing": [],
+          "status": "complete"
+        },
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": [
+          "doc-44fb644d1457"
+        ]
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E4",
+          "citation_id": "citation-e2e2ad2df4154f3c85d5b9ccecb982c9",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？\nRetrieval hint: prioritize the exact structured table rows from the named table, preserve decimal precision, and do not substitute rounded prose values.",
+        "mode": "mix",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "mix",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [],
+          "ll_keywords": [],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "general",
+          "person": null,
+          "time_range": null,
+          "temporal_focus": null,
+          "original_query": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？",
+          "retrieval_query": "Maturi 论文 Table 3 中 Change at 24 wk from randomization visit 的两组 Mean (SD) letters 分别是多少？\nRetrieval hint: prioritize the exact structured table rows from the named table, preserve decimal precision, and do not substitute rounded prose values.",
+          "suggested_mode": "mix",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [],
+          "low_level_keywords": []
+        },
+        "answer_present": true,
+        "citation_count": 1,
+        "citations_with_snippet": 1,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 10
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 1,
+        "final_evidence_count": 1,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-table-4"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q5",
+      "iteration": 1,
+      "outcome": "failed",
+      "errors": [
+        "binding_rejected",
+        "upstream_insufficient",
+        "citations_empty",
+        "source_missing_Maturi",
+        "source_missing_Ozsay",
+        "source_missing_邓爱萍"
+      ],
+      "http_status": 200,
+      "elapsed_seconds": 95.6,
+      "answer": "现有资料不足以提供可核验的答案。",
+      "citations": [],
+      "binding": {
+        "status": "rejected",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "insufficient",
+        "answer_evidence_ids": [],
+        "citation_evidence_ids": [],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {
+          "requested": [
+            "doc-adb5ca1c181a.pdf",
+            "doc-c6a640f17b5a.pdf",
+            "doc-44fb644d1457.pdf"
+          ],
+          "matched": [
+            "doc-adb5ca1c181a.pdf",
+            "doc-c6a640f17b5a.pdf",
+            "doc-44fb644d1457.pdf"
+          ],
+          "missing": [],
+          "status": "complete"
+        },
+        "retry_count": 1,
+        "initial_status": "invalid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [
+          "*   随访时间为24周 [E11-E16]。",
+          "综上所述，三项研究均支持在地塞米松植入剂联合抗VEGF药物治疗DME中，早期联合治疗在解剖学改善（CMT降低）方面优于单药治疗。邓爱萍 2023 和 Ozsaygılı 2024 的研究还显示了视力改善的优势，而 Maturi 2018 的研究则未发现视力改善的显著差异。安全性方面，高眼压是联合治疗需关注的主要风险。"
+        ],
+        "initial_fact_validation_errors": [
+          {
+            "type": "unsupported_numeric_value",
+            "value": "24",
+            "evidence_ids": [
+              "E13",
+              "E19"
+            ],
+            "supporting_evidence_ids": [
+              "E1",
+              "E5",
+              "E8",
+              "E11",
+              "E12",
+              "E15",
+              "E16",
+              "E17",
+              "E18"
+            ]
+          }
+        ],
+        "correction_status": "invalid",
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [
+          "*   随访时间为24周 [E11-E16]。",
+          "综上所述，三项研究均支持在地塞米松植入剂联合抗VEGF药物治疗DME中，早期联合治疗在解剖学改善（CMT降低）方面优于单药治疗。邓爱萍 2023 和 Ozsaygılı 2024 的研究还显示了视力改善的优势，而 Maturi 2018 的研究则未发现视力改善的显著差异。安全性方面，高眼压是联合治疗需关注的主要风险。"
+        ],
+        "correction_fact_validation_errors": [
+          {
+            "type": "unsupported_numeric_value",
+            "value": "24",
+            "evidence_ids": [
+              "E13",
+              "E19"
+            ],
+            "supporting_evidence_ids": [
+              "E1",
+              "E5",
+              "E8",
+              "E11",
+              "E12",
+              "E15",
+              "E16",
+              "E17",
+              "E18"
+            ]
+          }
+        ],
+        "document_scope_ids": [
+          "doc-adb5ca1c181a",
+          "doc-c6a640f17b5a",
+          "doc-44fb644d1457"
+        ]
+      },
+      "source_checks": [],
+      "debug": {
+        "question": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+        "mode": "mix",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "mix",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [],
+          "ll_keywords": [],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "general",
+          "person": "三篇文档",
+          "time_range": {
+            "start": "2018",
+            "end": "2023"
+          },
+          "temporal_focus": "range",
+          "original_query": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+          "retrieval_query": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+          "suggested_mode": "mix",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [],
+          "low_level_keywords": []
+        },
+        "answer_present": true,
+        "citation_count": 0,
+        "citations_with_snippet": 0,
+        "warnings": [
+          "citations_missing"
+        ],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 20
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 0,
+        "final_evidence_count": 0,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": []
+        },
+        "answer_grounding": "insufficient_evidence",
+        "answer_path": "insufficient_evidence",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q5",
+      "iteration": 2,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 30,
+      "answer": "**研究对象**\n\n*   **邓爱萍 2023**：纳入50例50眼累及黄斑中心凹的糖尿病性黄斑水肿（DME）患者，这些患者被定义为对抗血管内皮生长因子（VEGF）治疗反应不佳 [E1]。\n*   **Ozsaygılı 2024**：纳入82例82眼完成12个月随访的DME患者，分为连续治疗（CT）组和按需治疗（AM）组 [E13]。\n*   **Maturi 2018**：研究涉及接受雷珠单抗治疗的DME患者，其中一部分患者在雷珠单抗治疗基础上早期联合地塞米松玻璃体内植入剂（IDI），另一部分为雷珠单抗单药治疗（ sham treatment + ranibizumab） [E7][E11]。\n\n**治疗方案**\n\n*   **邓爱萍 2023**：\n    *   **联合组**：首针康柏西普治疗后2周行地塞米松玻璃体内植入剂（IDI）注射，随后继续每月1次康柏西普治疗共4次，之后改为每2个月1次共3次，观察终点为48周 [E1][E15]。\n    *   **单药组**：每月1次康柏西普治疗共4次，之后改为每2个月1次共3次，观察终点为48周 [E1][E15]。\n*   **Ozsaygılı 2024**：\n    *   **联合组**：阿柏西普联合地塞米松植入剂 [E13]。\n    *   **单药组**：阿柏西普单药治疗 [E13]。\n    *   随访时间为12个月 [E13]。\n*   **Maturi 2018**：\n    *   **联合组**：地塞米松植入剂联合雷珠单抗 [E7][E11]。\n    *   **单药组**：假手术联合雷珠单抗 [E7][E11]。\n    *   主要观察指标包括24周时的结果 [E11][E12]。\n\n**主要结论**\n\n*   **邓爱萍 2023**：\n    *   早期联合IDI与康柏西普可快速缓解抗VEGF治疗反应不佳DME患眼的黄斑水肿，获得更好的持续性视力改善，其效果优于康柏西普单药治疗 [E1]。\n    *   联合组在视力提升上的优势持续到第24周，且在治疗的第4周至第48周中，联合组患眼黄斑中心凹厚度（CMT）均低于单药组 [E1]。\n    *   安全性方面，联合组高眼压发生率高于单药组（24%比8%），但均可通过药物控制 [E1]。\n*   **Ozsaygılı 2024**：\n    *   基线时，联合组和单药组在人口统计学和临床特征上无显著差异 [E13]。\n    *   联合治疗组在12个月时中央视网膜厚度（CMT）和总黄斑体积（TMV）的降低幅度显著大于单药组 [E19]。\n*   **Maturi 2018**：\n    *   在24周时，联合治疗组（地塞米松+雷珠单抗）与单药组（雷珠单抗）在最佳矫正视力（BCVA）改善方面无显著统计学差异 [E11]。\n    *   然而，联合治疗组在解剖学指标上表现更好，24周时中央子场厚度（CST）低于性别和OCT机器特异性值的患者比例显著高于单药组（52% vs 31%，P=.02） [E12]。\n    *   联合治疗组在24周时的CST均值降低幅度也显著大于单药组（-110 µm vs -62 µm，P<.001） [E12]。",
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-fb119fab27c241b59a496800b5fd9787",
+          "title": "doc-adb5ca1c181a.pdf",
+          "document_id": "doc-adb5ca1c181a.pdf",
+          "chunk_id": "doc-5e887a249638ab6d7831ab6f139f2d5a-chunk-001",
+          "asset_type": null
+        },
+        {
+          "evidence_id": "E13",
+          "citation_id": "citation-2394669166f74b348dc03c4c7668de6d",
+          "title": "doc-c6a640f17b5a.pdf",
+          "document_id": "doc-c6a640f17b5a.pdf",
+          "chunk_id": "doc-5fcc77052189839e646d3f454db9e2f6-chunk-011",
+          "asset_type": null
+        },
+        {
+          "evidence_id": "E7",
+          "citation_id": "citation-84181418be324e68bf2ab07599c48991",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-013",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E11",
+          "citation_id": "citation-e1df863e52b3462095f10f742d011e82",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-021",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E15",
+          "citation_id": "citation-5fb2c8038258414180034fa6b6cde46f",
+          "title": "doc-adb5ca1c181a.pdf",
+          "document_id": "doc-adb5ca1c181a.pdf",
+          "chunk_id": "doc-5e887a249638ab6d7831ab6f139f2d5a-chunk-004",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E12",
+          "citation_id": "citation-80d77b482ea54513977915775b9a74d1",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-023",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E19",
+          "citation_id": "citation-714cf78b9b8b458fbba9f5eb02320712",
+          "title": "doc-c6a640f17b5a.pdf",
+          "document_id": "doc-c6a640f17b5a.pdf",
+          "chunk_id": "doc-5fcc77052189839e646d3f454db9e2f6-chunk-013",
+          "asset_type": "table"
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E1",
+          "E13",
+          "E7",
+          "E11",
+          "E15",
+          "E12",
+          "E19"
+        ],
+        "citation_evidence_ids": [
+          "E1",
+          "E13",
+          "E7",
+          "E11",
+          "E15",
+          "E12",
+          "E19"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {
+          "requested": [
+            "doc-adb5ca1c181a.pdf",
+            "doc-c6a640f17b5a.pdf",
+            "doc-44fb644d1457.pdf"
+          ],
+          "matched": [
+            "doc-adb5ca1c181a.pdf",
+            "doc-c6a640f17b5a.pdf",
+            "doc-44fb644d1457.pdf"
+          ],
+          "missing": [],
+          "status": "complete"
+        },
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": [
+          "doc-adb5ca1c181a",
+          "doc-c6a640f17b5a",
+          "doc-44fb644d1457"
+        ]
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-fb119fab27c241b59a496800b5fd9787",
+          "http_status": 200,
+          "document_title": "邓爱萍2023.9 眼科新进展.pdf",
+          "contains_table": false
+        },
+        {
+          "evidence_id": "E13",
+          "citation_id": "citation-2394669166f74b348dc03c4c7668de6d",
+          "http_status": 200,
+          "document_title": "Ozsaygılı C.Int Ophthalmol. 2024.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E7",
+          "citation_id": "citation-84181418be324e68bf2ab07599c48991",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E11",
+          "citation_id": "citation-e1df863e52b3462095f10f742d011e82",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E15",
+          "citation_id": "citation-5fb2c8038258414180034fa6b6cde46f",
+          "http_status": 200,
+          "document_title": "邓爱萍2023.9 眼科新进展.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E12",
+          "citation_id": "citation-80d77b482ea54513977915775b9a74d1",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E19",
+          "citation_id": "citation-714cf78b9b8b458fbba9f5eb02320712",
+          "http_status": 200,
+          "document_title": "Ozsaygılı C.Int Ophthalmol. 2024.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+        "mode": "mix",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "mix",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [],
+          "ll_keywords": [],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "general",
+          "person": "三篇文档",
+          "time_range": {
+            "start": "2018",
+            "end": "2023"
+          },
+          "temporal_focus": "range",
+          "original_query": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+          "retrieval_query": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+          "suggested_mode": "mix",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [],
+          "low_level_keywords": []
+        },
+        "answer_present": true,
+        "citation_count": 7,
+        "citations_with_snippet": 7,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 20
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 7,
+        "final_evidence_count": 7,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-table-2",
+            "asset-table-4",
+            "asset-table-2",
+            "asset-table-4",
+            "asset-table-2"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q5",
+      "iteration": 3,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 58.6,
+      "answer": "**研究对象**\n\n*   **邓爱萍 2023**：纳入50例50眼累及黄斑中心凹的糖尿病性黄斑水肿（DME）患者，这些患者被定义为对抗血管内皮生长因子（VEGF）治疗反应不佳 [E1]。\n*   **Ozsaygılı 2024**：纳入82例82眼完成12个月随访的DME患者，分为连续治疗（CT）组和按需治疗（AM）组 [E13]。\n*   **Maturi 2018**：研究涉及接受雷珠单抗治疗的DME患者，其中一部分患者在雷珠单抗治疗基础上早期联合地塞米松玻璃体内植入剂（IDI），另一部分为雷珠单抗单药治疗（ sham treatment + ranibizumab） [E7][E11]。\n\n**治疗方案**\n\n*   **邓爱萍 2023**：\n    *   **联合组**：首针康柏西普治疗后2周行地塞米松玻璃体内植入剂（IDI）注射，随后继续每月1次康柏西普治疗共4次，之后改为每2个月1次共3次，观察终点为48周 [E1][E15]。\n    *   **单药组**：每月1次康柏西普治疗共4次，之后改为每2个月1次共3次，观察终点为48周 [E1][E15]。\n*   **Ozsaygılı 2024**：\n    *   **联合组**：阿柏西普联合地塞米松植入剂 [E13]。\n    *   **单药组**：阿柏西普单药治疗 [E13]。\n    *   随访时间为12个月 [E13]。\n*   **Maturi 2018**：\n    *   **联合组**：地塞米松植入剂联合雷珠单抗 [E7][E11]。\n    *   **单药组**：假手术联合雷珠单抗 [E7][E11]。\n    *   主要观察指标包括24周时的结果 [E11][E12]。\n\n**主要结论**\n\n*   **邓爱萍 2023**：\n    *   早期联合IDI与康柏西普可快速缓解抗VEGF治疗反应不佳DME患眼的黄斑水肿，获得更好的持续性视力改善，其效果优于康柏西普单药治疗 [E1]。\n    *   联合组在视力提升上的优势持续到第24周，且在治疗的第4周至第48周中，联合组患眼黄斑中心凹厚度（CMT）均低于单药组 [E1]。\n    *   安全性方面，联合组高眼压发生率高于单药组（24%比8%），但均可通过药物控制 [E1]。\n*   **Ozsaygılı 2024**：\n    *   基线时，联合组和单药组在人口统计学和临床特征上无显著差异 [E13]。\n    *   联合治疗组在12个月时中央视网膜厚度（CMT）和总黄斑体积（TMV）的降低幅度显著大于单药组 [E19]。\n*   **Maturi 2018**：\n    *   在24周时，联合治疗组（地塞米松+雷珠单抗）与单药组（雷珠单抗）在最佳矫正视力（BCVA）改善方面无显著统计学差异 [E11]。\n    *   然而，联合治疗组在解剖学指标上表现更好，24周时中央子场厚度（CST）低于性别和OCT机器特异性值的患者比例显著高于单药组（52% vs 31%，P=.02） [E12]。\n    *   联合治疗组在24周时的CST均值降低幅度也显著大于单药组（-110 µm vs -62 µm，P<.001） [E12]。",
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-e418c69272094f86ad500dc0d676c8fc",
+          "title": "doc-adb5ca1c181a.pdf",
+          "document_id": "doc-adb5ca1c181a.pdf",
+          "chunk_id": "doc-5e887a249638ab6d7831ab6f139f2d5a-chunk-001",
+          "asset_type": null
+        },
+        {
+          "evidence_id": "E13",
+          "citation_id": "citation-db347ca4f6f94ae2a99c484e639bd97b",
+          "title": "doc-c6a640f17b5a.pdf",
+          "document_id": "doc-c6a640f17b5a.pdf",
+          "chunk_id": "doc-5fcc77052189839e646d3f454db9e2f6-chunk-011",
+          "asset_type": null
+        },
+        {
+          "evidence_id": "E7",
+          "citation_id": "citation-a252ea719ea04803b9bc7a941f7a992d",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-013",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E11",
+          "citation_id": "citation-dec0ed4155e844d08cc8a9f1cf94e436",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-021",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E15",
+          "citation_id": "citation-ab9eed4bc92446518b06b4ba179f2086",
+          "title": "doc-adb5ca1c181a.pdf",
+          "document_id": "doc-adb5ca1c181a.pdf",
+          "chunk_id": "doc-5e887a249638ab6d7831ab6f139f2d5a-chunk-004",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E12",
+          "citation_id": "citation-47fd6c4b6463461d9f9853acd1503641",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-023",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E19",
+          "citation_id": "citation-0fa1773c59534cb2a9ba91095aa33a6b",
+          "title": "doc-c6a640f17b5a.pdf",
+          "document_id": "doc-c6a640f17b5a.pdf",
+          "chunk_id": "doc-5fcc77052189839e646d3f454db9e2f6-chunk-013",
+          "asset_type": "table"
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E1",
+          "E13",
+          "E7",
+          "E11",
+          "E15",
+          "E12",
+          "E19"
+        ],
+        "citation_evidence_ids": [
+          "E1",
+          "E13",
+          "E7",
+          "E11",
+          "E15",
+          "E12",
+          "E19"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {
+          "requested": [
+            "doc-adb5ca1c181a.pdf",
+            "doc-c6a640f17b5a.pdf",
+            "doc-44fb644d1457.pdf"
+          ],
+          "matched": [
+            "doc-adb5ca1c181a.pdf",
+            "doc-c6a640f17b5a.pdf",
+            "doc-44fb644d1457.pdf"
+          ],
+          "missing": [],
+          "status": "complete"
+        },
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": [
+          "doc-adb5ca1c181a",
+          "doc-c6a640f17b5a",
+          "doc-44fb644d1457"
+        ]
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-e418c69272094f86ad500dc0d676c8fc",
+          "http_status": 200,
+          "document_title": "邓爱萍2023.9 眼科新进展.pdf",
+          "contains_table": false
+        },
+        {
+          "evidence_id": "E13",
+          "citation_id": "citation-db347ca4f6f94ae2a99c484e639bd97b",
+          "http_status": 200,
+          "document_title": "Ozsaygılı C.Int Ophthalmol. 2024.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E7",
+          "citation_id": "citation-a252ea719ea04803b9bc7a941f7a992d",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E11",
+          "citation_id": "citation-dec0ed4155e844d08cc8a9f1cf94e436",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E15",
+          "citation_id": "citation-ab9eed4bc92446518b06b4ba179f2086",
+          "http_status": 200,
+          "document_title": "邓爱萍2023.9 眼科新进展.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E12",
+          "citation_id": "citation-47fd6c4b6463461d9f9853acd1503641",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E19",
+          "citation_id": "citation-0fa1773c59534cb2a9ba91095aa33a6b",
+          "http_status": 200,
+          "document_title": "Ozsaygılı C.Int Ophthalmol. 2024.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+        "mode": "mix",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "mix",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [],
+          "ll_keywords": [],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "general",
+          "person": "三篇文档",
+          "time_range": {
+            "start": "2018",
+            "end": "2023"
+          },
+          "temporal_focus": "range",
+          "original_query": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+          "retrieval_query": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+          "suggested_mode": "mix",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [],
+          "low_level_keywords": []
+        },
+        "answer_present": true,
+        "citation_count": 7,
+        "citations_with_snippet": 7,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 20
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 7,
+        "final_evidence_count": 7,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-table-2",
+            "asset-table-4",
+            "asset-table-2",
+            "asset-table-4",
+            "asset-table-2"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q5",
+      "iteration": 4,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 73.5,
+      "answer": "**研究对象**\n\n*   **邓爱萍 2023**：纳入50例50眼累及黄斑中心凹的糖尿病性黄斑水肿（DME）患者，这些患者被定义为对抗血管内皮生长因子（VEGF）治疗反应不佳 [E1]。\n*   **Ozsaygılı 2024**：纳入82例82眼完成12个月随访的DME患者，分为连续治疗（CT）组和每月治疗（MT）组 [E13]。\n*   **Maturi 2018**：研究涉及接受雷珠单抗治疗的DME患者，其中一部分患者在雷珠单抗治疗基础上早期联合地塞米松玻璃体内植入剂（IDI），另一部分为雷珠单抗单药治疗（通过假手术对照体现） [E7][E11]。\n\n**治疗方案**\n\n*   **邓爱萍 2023**：将患者分为康柏西普单药组及地塞米松玻璃体内植入剂（IDI）早期联合康柏西普组。联合组在首针康柏西普治疗后2周行IDI注射，随后两组均继续康柏西普治疗（前4次每月1次，后3次每2个月1次），观察终点为48周 [E1][E15]。\n*   **Ozsaygılı 2024**：比较了两种注射间隔方案。CT组接受连续治疗，MT组接受每月治疗，均联合地塞米松植入剂与阿柏西普（Aflibercept） [E13]。\n*   **Maturi 2018**：比较了“地塞米松+雷珠单抗”联合治疗与“假手术+雷珠单抗”单药治疗的效果，观察期为24周 [E11]。\n\n**主要结论**\n\n*   **邓爱萍 2023**：IDI早期联合康柏西普可快速缓解抗VEGF治疗反应不佳DME患眼的黄斑水肿，获得更好的持续性视力改善，其效果优于康柏西普单药治疗。但联合治疗需关注患者眼压增高的可能，尤其在注射后1～2个月为高峰期 [E1]。\n*   **Ozsaygılı 2024**：在12个月的随访中，联合治疗组在降低黄斑中心凹厚度（CMT）和总黄斑体积（TMV）方面均显示出统计学意义的显著改善，且这种解剖学改善在联合治疗组中更为明显 [E19]。\n*   **Maturi 2018**：在24周时，联合治疗组的视网膜厚度发生了显著降低，但联合治疗组和雷珠单抗组患者的平均最佳矫正视力（BCVA）差异无统计学意义 [E8]。",
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-603150f8c97c4edbb642cd938b065532",
+          "title": "doc-adb5ca1c181a.pdf",
+          "document_id": "doc-adb5ca1c181a.pdf",
+          "chunk_id": "doc-5e887a249638ab6d7831ab6f139f2d5a-chunk-001",
+          "asset_type": null
+        },
+        {
+          "evidence_id": "E13",
+          "citation_id": "citation-eb739d28c898436495941cb7726b34e0",
+          "title": "doc-c6a640f17b5a.pdf",
+          "document_id": "doc-c6a640f17b5a.pdf",
+          "chunk_id": "doc-5fcc77052189839e646d3f454db9e2f6-chunk-011",
+          "asset_type": null
+        },
+        {
+          "evidence_id": "E7",
+          "citation_id": "citation-4ce3977d47f248cb8117247024e17ee9",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-013",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E11",
+          "citation_id": "citation-b47d0443f3a54856acacc4aa3d9e4d21",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-021",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E15",
+          "citation_id": "citation-a6b1a99a0b1440b8b1d285fe3094258a",
+          "title": "doc-adb5ca1c181a.pdf",
+          "document_id": "doc-adb5ca1c181a.pdf",
+          "chunk_id": "doc-5e887a249638ab6d7831ab6f139f2d5a-chunk-004",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E19",
+          "citation_id": "citation-fa97c76a42a140c59f208139b9c117ba",
+          "title": "doc-c6a640f17b5a.pdf",
+          "document_id": "doc-c6a640f17b5a.pdf",
+          "chunk_id": "doc-5fcc77052189839e646d3f454db9e2f6-chunk-013",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E8",
+          "citation_id": "citation-19e66792549147e9bde9bafbd14a38b3",
+          "title": "doc-adb5ca1c181a.pdf",
+          "document_id": "doc-adb5ca1c181a.pdf",
+          "chunk_id": "doc-5e887a249638ab6d7831ab6f139f2d5a-chunk-012",
+          "asset_type": null
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E1",
+          "E13",
+          "E7",
+          "E11",
+          "E15",
+          "E19",
+          "E8"
+        ],
+        "citation_evidence_ids": [
+          "E1",
+          "E13",
+          "E7",
+          "E11",
+          "E15",
+          "E19",
+          "E8"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {
+          "requested": [
+            "doc-adb5ca1c181a.pdf",
+            "doc-c6a640f17b5a.pdf",
+            "doc-44fb644d1457.pdf"
+          ],
+          "matched": [
+            "doc-adb5ca1c181a.pdf",
+            "doc-c6a640f17b5a.pdf",
+            "doc-44fb644d1457.pdf"
+          ],
+          "missing": [],
+          "status": "complete"
+        },
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": [
+          "doc-adb5ca1c181a",
+          "doc-c6a640f17b5a",
+          "doc-44fb644d1457"
+        ]
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-603150f8c97c4edbb642cd938b065532",
+          "http_status": 200,
+          "document_title": "邓爱萍2023.9 眼科新进展.pdf",
+          "contains_table": false
+        },
+        {
+          "evidence_id": "E13",
+          "citation_id": "citation-eb739d28c898436495941cb7726b34e0",
+          "http_status": 200,
+          "document_title": "Ozsaygılı C.Int Ophthalmol. 2024.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E7",
+          "citation_id": "citation-4ce3977d47f248cb8117247024e17ee9",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E11",
+          "citation_id": "citation-b47d0443f3a54856acacc4aa3d9e4d21",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E15",
+          "citation_id": "citation-a6b1a99a0b1440b8b1d285fe3094258a",
+          "http_status": 200,
+          "document_title": "邓爱萍2023.9 眼科新进展.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E19",
+          "citation_id": "citation-fa97c76a42a140c59f208139b9c117ba",
+          "http_status": 200,
+          "document_title": "Ozsaygılı C.Int Ophthalmol. 2024.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E8",
+          "citation_id": "citation-19e66792549147e9bde9bafbd14a38b3",
+          "http_status": 200,
+          "document_title": "邓爱萍2023.9 眼科新进展.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+        "mode": "mix",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "mix",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [],
+          "ll_keywords": [],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "general",
+          "person": "三篇文档",
+          "time_range": {
+            "start": "2018",
+            "end": "2023"
+          },
+          "temporal_focus": "range",
+          "original_query": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+          "retrieval_query": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+          "suggested_mode": "mix",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [],
+          "low_level_keywords": []
+        },
+        "answer_present": true,
+        "citation_count": 7,
+        "citations_with_snippet": 7,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 20
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 7,
+        "final_evidence_count": 7,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-table-2",
+            "asset-table-4",
+            "asset-table-2",
+            "asset-table-2"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    },
+    {
+      "case_id": "Q5",
+      "iteration": 5,
+      "outcome": "passed",
+      "errors": [],
+      "http_status": 200,
+      "elapsed_seconds": 70.1,
+      "answer": "**研究对象**\n\n*   **邓爱萍 2023**：纳入50例50眼累及黄斑中心凹的糖尿病性黄斑水肿（DME）患者，这些患者被定义为对抗血管内皮生长因子（抗VEGF）治疗反应不佳 [E1]。\n*   **Ozsaygılı 2024**：纳入82例82眼完成12个月随访的DME患者，分为连续治疗（CT）组和每月治疗（AM）组 [E13]。\n*   **Maturi 2018**：研究针对既往接受过抗VEGF治疗且反应不佳的DME患者，纳入65名接受“地塞米松+雷珠单抗”治疗的患者和64名接受“假手术+雷珠单抗”治疗的患者 [E7]。\n\n**治疗方案**\n\n*   **邓爱萍 2023**：\n    *   **联合组**：首针康柏西普治疗后2周行地塞米松玻璃体内植入剂（IDI）注射，随后继续康柏西普治疗（前4次每月1次，后3次每2个月1次），观察终点为48周 [E1]。\n    *   **单药组**：仅接受康柏西普治疗，方案同上 [E1]。\n*   **Ozsaygılı 2024**：\n    *   **联合组**：地塞米松植入剂联合阿柏西普（Aflibercept）治疗 [E13]。\n    *   **单药组**：仅接受阿柏西普治疗 [E13]。\n    *   随访时间为12个月 [E13]。\n*   **Maturi 2018**：\n    *   **联合组**：在继续雷珠单抗治疗的基础上，加用地塞米松玻璃体内植入剂（IDI） [E7]。\n    *   **对照组**：在继续雷珠单抗治疗的基础上，进行假手术（Sham Treatment） [E7]。\n    *   主要观察终点为24周 [E11]。\n\n**主要结论**\n\n*   **邓爱萍 2023**：\n    *   **疗效**：IDI早期联合康柏西普可快速缓解抗VEGF治疗反应不佳DME患眼的黄斑水肿，获得更好的持续性视力改善，其效果优于康柏西普单药治疗 [E1]。联合组在第8周至第48周的BCVA优于单药组，且从第4周至第48周的CMT均低于单药组 [E1]。\n    *   **安全性**：联合组高眼压发生率高于单药组（24% vs 8%），多发生于治疗后1～2个月，但均可通过抗青光眼药物有效控制 [E1]。\n*   **Ozsaygılı 2024**：\n    *   **疗效**：与单药治疗相比，联合治疗在降低中央黄斑厚度（CMT）和总黄斑体积（TMV）方面显示出显著优势，尤其是在治疗3个月后，联合组的CMT和TMV显著低于单药组 [E19]。\n*   **Maturi 2018**：\n    *   **疗效**：在24周时，联合治疗组（地塞米松+雷珠单抗）与对照组（假手术+雷珠单抗）在最佳矫正视力（BCVA）改善方面无显著统计学差异（平均视力变化分别为2.7 vs 3.0字母，P=.73） [E16]。\n    *   **解剖学**：然而，联合治疗组在黄斑中心凹厚度（CST）的降低上显著优于对照组（平均变化-110 vs -62 µm，P<.001），且更多患者实现了CST低于性别和OCT机器特异性正常值 [E12]。\n    *   **讨论指出**：尽管Matri等研究显示视网膜厚度显著降低，但平均BCVA差异无统计学意义，这可能与其IDI介入时间较晚有关 [E8]。",
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-34398c9f4dd84cdf80e9e89e8807afdd",
+          "title": "doc-adb5ca1c181a.pdf",
+          "document_id": "doc-adb5ca1c181a.pdf",
+          "chunk_id": "doc-5e887a249638ab6d7831ab6f139f2d5a-chunk-001",
+          "asset_type": null
+        },
+        {
+          "evidence_id": "E13",
+          "citation_id": "citation-f91f52c508524415a41593e1d1854299",
+          "title": "doc-c6a640f17b5a.pdf",
+          "document_id": "doc-c6a640f17b5a.pdf",
+          "chunk_id": "doc-5fcc77052189839e646d3f454db9e2f6-chunk-011",
+          "asset_type": null
+        },
+        {
+          "evidence_id": "E7",
+          "citation_id": "citation-65ffc1aac9d84c87af60ccb17f77abb6",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-013",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E11",
+          "citation_id": "citation-9632d9ce65bd442fa92c0d59338b05be",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-021",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E19",
+          "citation_id": "citation-cadd95fcaf014bce81d3c4ba208248c4",
+          "title": "doc-c6a640f17b5a.pdf",
+          "document_id": "doc-c6a640f17b5a.pdf",
+          "chunk_id": "doc-5fcc77052189839e646d3f454db9e2f6-chunk-013",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E16",
+          "citation_id": "citation-746bb7c3e32747cb9b59652f7277fcc7",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-022",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E12",
+          "citation_id": "citation-e09401728ab04d31ba70d1ea7b514e0e",
+          "title": "doc-44fb644d1457.pdf",
+          "document_id": "doc-44fb644d1457.pdf",
+          "chunk_id": "doc-0c299f37c08ff6dcc5f28a2318329b5d-chunk-023",
+          "asset_type": "table"
+        },
+        {
+          "evidence_id": "E8",
+          "citation_id": "citation-4ede7b312b7c44ccb6d6ab1d82fe1708",
+          "title": "doc-adb5ca1c181a.pdf",
+          "document_id": "doc-adb5ca1c181a.pdf",
+          "chunk_id": "doc-5e887a249638ab6d7831ab6f139f2d5a-chunk-012",
+          "asset_type": null
+        }
+      ],
+      "binding": {
+        "status": "valid",
+        "upstream_version": "chunk-bindings-v18",
+        "required_version": "chunk-bindings-v18",
+        "upstream_status": "valid",
+        "answer_evidence_ids": [
+          "E1",
+          "E13",
+          "E7",
+          "E11",
+          "E19",
+          "E16",
+          "E12",
+          "E8"
+        ],
+        "citation_evidence_ids": [
+          "E1",
+          "E13",
+          "E7",
+          "E11",
+          "E19",
+          "E16",
+          "E12",
+          "E8"
+        ],
+        "invalid_evidence_ids": [],
+        "uncited_segments": [],
+        "fact_validation_errors": [],
+        "document_coverage": {
+          "requested": [
+            "doc-adb5ca1c181a.pdf",
+            "doc-c6a640f17b5a.pdf",
+            "doc-44fb644d1457.pdf"
+          ],
+          "matched": [
+            "doc-adb5ca1c181a.pdf",
+            "doc-c6a640f17b5a.pdf",
+            "doc-44fb644d1457.pdf"
+          ],
+          "missing": [],
+          "status": "complete"
+        },
+        "retry_count": 0,
+        "initial_status": "valid",
+        "initial_invalid_evidence_ids": [],
+        "initial_uncited_segments": [],
+        "initial_fact_validation_errors": [],
+        "correction_status": null,
+        "correction_invalid_evidence_ids": [],
+        "correction_uncited_segments": [],
+        "correction_fact_validation_errors": [],
+        "document_scope_ids": [
+          "doc-adb5ca1c181a",
+          "doc-c6a640f17b5a",
+          "doc-44fb644d1457"
+        ]
+      },
+      "source_checks": [
+        {
+          "evidence_id": "E1",
+          "citation_id": "citation-34398c9f4dd84cdf80e9e89e8807afdd",
+          "http_status": 200,
+          "document_title": "邓爱萍2023.9 眼科新进展.pdf",
+          "contains_table": false
+        },
+        {
+          "evidence_id": "E13",
+          "citation_id": "citation-f91f52c508524415a41593e1d1854299",
+          "http_status": 200,
+          "document_title": "Ozsaygılı C.Int Ophthalmol. 2024.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E7",
+          "citation_id": "citation-65ffc1aac9d84c87af60ccb17f77abb6",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E11",
+          "citation_id": "citation-9632d9ce65bd442fa92c0d59338b05be",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E19",
+          "citation_id": "citation-cadd95fcaf014bce81d3c4ba208248c4",
+          "http_status": 200,
+          "document_title": "Ozsaygılı C.Int Ophthalmol. 2024.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E16",
+          "citation_id": "citation-746bb7c3e32747cb9b59652f7277fcc7",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E12",
+          "citation_id": "citation-e09401728ab04d31ba70d1ea7b514e0e",
+          "http_status": 200,
+          "document_title": "Maturi RK. JAMA Ophthalmol. 2018.pdf",
+          "contains_table": true
+        },
+        {
+          "evidence_id": "E8",
+          "citation_id": "citation-4ede7b312b7c44ccb6d6ab1d82fe1708",
+          "http_status": 200,
+          "document_title": "邓爱萍2023.9 眼科新进展.pdf",
+          "contains_table": true
+        }
+      ],
+      "debug": {
+        "question": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+        "mode": "mix",
+        "top_k": 5,
+        "chunk_top_k": 20,
+        "query_plan": {
+          "mode": "mix",
+          "top_k": 5,
+          "chunk_top_k": 20,
+          "enable_rerank": true,
+          "hl_keywords": [],
+          "ll_keywords": [],
+          "max_entity_tokens": 6000,
+          "max_relation_tokens": 8000,
+          "max_total_tokens": 30000,
+          "include_references": true,
+          "include_chunk_content": true
+        },
+        "query_rewrite": {
+          "planner": "product_rule",
+          "llm_called": false,
+          "call_count": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "intent": "general",
+          "person": "三篇文档",
+          "time_range": {
+            "start": "2018",
+            "end": "2023"
+          },
+          "temporal_focus": "range",
+          "original_query": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+          "retrieval_query": "比较 Maturi 2018、Ozsaygılı 2024 和邓爱萍 2023 三篇文档的研究对象、治疗方案和主要结论。",
+          "suggested_mode": "mix",
+          "suggested_top_k": 5,
+          "suggested_chunk_top_k": 20,
+          "high_level_keywords": [],
+          "low_level_keywords": []
+        },
+        "answer_present": true,
+        "citation_count": 8,
+        "citations_with_snippet": 8,
+        "warnings": [],
+        "raw_summary": {
+          "answer_keys": [
+            "correction_fact_validation_errors",
+            "correction_invalid_evidence_ids",
+            "correction_uncited_segments",
+            "data",
+            "document_coverage",
+            "evidence_binding_correction_status",
+            "evidence_binding_initial_status",
+            "evidence_binding_retry_count",
+            "evidence_binding_status",
+            "evidence_binding_version",
+            "evidence_bindings",
+            "fact_validation_errors",
+            "initial_fact_validation_errors",
+            "initial_invalid_evidence_ids",
+            "initial_uncited_segments",
+            "invalid_evidence_ids",
+            "references",
+            "response",
+            "uncited_segments"
+          ],
+          "data_keys": [
+            "chunks",
+            "entities",
+            "evidence_bindings",
+            "evidence_catalog",
+            "references",
+            "relationships"
+          ],
+          "data_chunk_count": 20
+        },
+        "retrieval_strategy": "evidence_first",
+        "retrieval_candidate_count": 8,
+        "final_evidence_count": 8,
+        "answer_section_count": 1,
+        "generator_model": "lightrag",
+        "retrieval_fallback": {
+          "status": "not_needed"
+        },
+        "asset_query": {
+          "status": "bound_chunk_projection_only",
+          "candidate_count": 0,
+          "asset_ids": [
+            "asset-table-2",
+            "asset-table-4",
+            "asset-table-2",
+            "asset-table-4",
+            "asset-table-4"
+          ]
+        },
+        "answer_grounding": "lightrag_bound_answer",
+        "answer_path": "lightrag_bound_answer",
+        "rerank_applied": false,
+        "rerank_status": "disabled_product_postprocess",
+        "lightrag_rerank_status": "unknown_unobservable",
+        "rerank_model": "qwen3-rerank",
+        "temporal_guard": "disabled_product_postprocess"
+      }
+    }
+  ],
+  "finished_at": "2026-07-20T07:05:57.654Z",
+  "summary": {
+    "total": 15,
+    "passed": 14,
+    "failed": 1
+  }
+}
